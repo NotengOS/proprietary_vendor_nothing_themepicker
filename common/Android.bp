@@ -1,0 +1,49 @@
+//
+// Automatically generated file. DO NOT MODIFY
+//
+
+soong_namespace {
+    imports: [
+    ],
+}
+
+android_app_import {
+    name: "NothingWallpapersBasicColorStub",
+    owner: "nothing/themepicker",
+    apk: "proprietary/system/app/NothingWallpapersBasicColorStub/NothingWallpapersBasicColorStub.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+android_app_import {
+    name: "NothingWallpapersStub",
+    owner: "nothing/themepicker",
+    apk: "proprietary/system/app/NothingWallpapersStub/NothingWallpapersStub.apk",
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+android_app_import {
+    name: "NothingWallpaperPicker",
+    owner: "nothing/themepicker",
+    apk: "proprietary/system_ext/priv-app/NothingWallpaperPicker/NothingWallpaperPicker.apk",
+    overrides: [
+        "ThemePicker",
+        "WallpaperPicker",
+        "WallpaperPicker2",
+        "WallpaperCropper",
+    ],
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    system_ext_specific: true,
+}
