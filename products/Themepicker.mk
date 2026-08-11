@@ -12,3 +12,8 @@ PRODUCT_PACKAGES += \
     FrameworkOverlayThemePicker \
     LauncherOverlayThemePicker \
     SettingsOverlayThemePicker
+
+# Config
+PRODUCT_COPY_FILES += \
+    vendor/nothing/themepicker/prebuilt/etc/com.nothing.wallpaper.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.nothing.wallpaper.xml \
+    vendor/nothing/themepicker/prebuilt/etc/sysconfig/com.nothing.wallpaper.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/com.nothing.wallpaper.xml
